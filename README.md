@@ -122,7 +122,7 @@ whether you have authorisation for a target, the answer is that you do not.
   independent, unofficial playbook and is not affiliated with or endorsed
   by VXControl.
 - **This skill** — written and maintained by
-  [Ahmad Raza](https://github.com/Ahmadraza970) (Ahmad Digital Studio).
+  [Ahmad Raza](https://github.com/Ahmadraza970), Freelancer at [Creatyve Digital — Website & SEO](https://creatyve.tech).
   Contributions and corrections are welcome via issues and pull requests.
 
 ---
